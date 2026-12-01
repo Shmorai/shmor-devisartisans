@@ -1,0 +1,79 @@
+{
+  "eyebrow": "Urbanisme · Permis de construire",
+  "title": "Affichage du permis de construire : mode d'emploi",
+  "description": "Panneau d'affichage du permis de construire : quand l'installer, ses dimensions, les mentions obligatoires et le délai de recours de deux mois à respecter.",
+  "h1": "Affichage du permis de construire : ce que le panneau doit indiquer",
+  "intro": "Vous avez obtenu votre permis de construire ? Avant même le premier coup de pelle, il faut l'afficher sur le terrain. Cet affichage n'est pas une simple formalité : il fait courir le délai pendant lequel des tiers peuvent contester l'autorisation. Voici ce que dit service-public.gouv.fr (page vérifiée le 13 février 2026) sur le moment, la forme et le contenu du panneau.",
+  "keywords": [
+    "affichage permis de construire",
+    "panneau permis de construire",
+    "mentions obligatoires panneau chantier",
+    "délai recours permis de construire",
+    "afficher son permis de construire",
+    "durée affichage permis",
+    "panneau d'affichage permis modèle",
+    "permis de construire validité",
+    "affichage déclaration préalable",
+    "début des travaux permis"
+  ],
+  "cardText": "Quand et comment afficher votre permis de construire, et quelles mentions faire figurer sur le panneau.",
+  "sections": [
+    {
+      "h2": "Quand faut-il afficher le permis de construire ?",
+      "html": "<p>L'affichage sur le terrain est obligatoire. Il commence dès la notification de l'arrêté, ou dès la fin du délai d'instruction en cas de certificat de non-opposition, et le panneau doit rester en place pendant toute la durée du chantier. Parallèlement, un extrait de l'autorisation est affiché en mairie dans les 8 jours suivant sa délivrance, pendant 2 mois.</p>"
+    },
+    {
+      "h2": "Quelles dimensions et quel emplacement ?",
+      "html": "<p>Le panneau est rectangulaire, avec des dimensions supérieures à 80 cm. Il doit être visible de l'extérieur et lisible depuis la voie publique ou les espaces ouverts au public. Fixez-le solidement, à hauteur de lecture, et protégez-le de la pluie (par exemple avec une pochette ou un panneau plastifié).</p>"
+    },
+    {
+      "h2": "Les mentions obligatoires du panneau",
+      "html": "<p>Le panneau doit comporter au minimum :</p><ul><li>le nom, la raison sociale ou la dénomination du bénéficiaire ;</li><li>la date et le numéro de l'autorisation ;</li><li>la nature du projet et la superficie du terrain ;</li><li>l'adresse de la mairie où le dossier peut être consulté ;</li><li>le nom de l'architecte auteur du projet, le cas échéant.</li></ul><p>Selon le projet, s'ajoutent la surface de plancher autorisée et la hauteur des constructions par rapport au sol naturel, le nombre maximum de lots (lotissement), le nombre d'emplacements (camping), ou la surface des bâtiments à démolir.</p>"
+    },
+    {
+      "h2": "Le délai de recours de deux mois",
+      "html": "<p>Le panneau doit mentionner le délai de recours contentieux de deux mois. Ce délai court à partir du premier jour d'une période continue de deux mois d'affichage. Tout recours doit aussi être notifié à l'auteur de la décision et au bénéficiaire par lettre recommandée avec accusé de réception, dans les quinze jours francs suivant son dépôt, sous peine d'irrecevabilité. C'est pourquoi un affichage soigné et continu est dans votre intérêt : il sécurise le début de vos travaux.</p>"
+    },
+    {
+      "h2": "Avant de lancer le chantier",
+      "html": "<p>Rappel : le permis est valable 3 ans et n'est plus valable si les travaux ne commencent pas dans ce délai ou s'ils sont interrompus plus d'un an. Pour comprendre quelle autorisation vous concerne, lisez notre article <a href=\"/blog/declaration-prealable-ou-permis/\">déclaration préalable ou permis de construire</a>. Avant de signer avec une entreprise, <a href=\"/blog/comparer-plusieurs-devis-travaux/\">comparez plusieurs devis</a> ; si votre projet est une extension, voyez aussi <a href=\"/blog/agrandir-sa-maison-etapes/\">les étapes pour agrandir sa maison</a>. Pour votre situation précise (PLU, secteur protégé), renseignez-vous auprès de la mairie.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qui doit afficher le permis de construire ?",
+      "a": "C'est le bénéficiaire de l'autorisation qui doit l'afficher sur le terrain, de façon visible depuis la voie publique."
+    },
+    {
+      "q": "Combien de temps faut-il afficher le panneau ?",
+      "a": "Le panneau doit rester en place pendant toute la durée du chantier. Le délai de recours de deux mois court à partir du premier jour d'une période continue de deux mois d'affichage."
+    },
+    {
+      "q": "Quelle est la taille du panneau ?",
+      "a": "Selon service-public.gouv.fr, il s'agit d'un panneau rectangulaire dont les dimensions sont supérieures à 80 cm."
+    },
+    {
+      "q": "Quelle est la durée de validité d'un permis de construire ?",
+      "a": "Trois ans. Il n'est plus valable si les travaux ne commencent pas dans ce délai ou s'ils sont interrompus plus d'un an."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Service-public.gouv.fr : Affichage du permis de construire sur le terrain",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1986"
+    }
+  ],
+  "related": [
+    "blog/declaration-prealable-ou-permis"
+  ],
+  "type": "post",
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "slug": "blog/affichage-permis-de-construire-panneau",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1503387837-b154d5074bd2",
+    "alt": "Personne dessinant un plan de construction",
+    "credit": "Daniel McCullough",
+    "creditUrl": "https://unsplash.com/@d_mccullough"
+  }
+}
