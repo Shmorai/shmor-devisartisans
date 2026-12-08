@@ -1,0 +1,88 @@
+{
+  "eyebrow": "Financement · Aides",
+  "title": "Éco-PTZ : financer vos travaux à taux zéro",
+  "description": "Éco-PTZ : qui peut en bénéficier, plafonds de 7 000 à 50 000 €, durée, artisan RGE et cumul avec MaPrimeRénov’. Le point avant de demander un devis.",
+  "h1": "Éco-PTZ : le prêt à taux zéro pour financer vos travaux de rénovation",
+  "intro": "L’éco-prêt à taux zéro (éco-PTZ) permet d’emprunter pour des travaux de rénovation énergétique sans payer d’intérêts. Les règles évoluent régulièrement : cet article reprend ce que dit service-public.gouv.fr, vérifié le 1er septembre 2026, et vous indique quoi confirmer auprès de votre banque avant de signer un devis.",
+  "keywords": [
+    "éco-ptz",
+    "eco ptz 2026",
+    "prêt à taux zéro rénovation",
+    "éco-prêt à taux zéro conditions",
+    "eco ptz plafond",
+    "eco ptz maprimenov",
+    "financer travaux isolation",
+    "éco-ptz rge",
+    "eco ptz audit énergétique",
+    "prêt travaux sans intérêts",
+    "éco-ptz durée remboursement",
+    "aides rénovation énergétique"
+  ],
+  "cardText": "Conditions, plafonds, durée et démarches pour demander un éco-PTZ, et comment le combiner avec MaPrimeRénov’.",
+  "sections": [
+    {
+      "h2": "Qu’est-ce que l’éco-PTZ ?",
+      "html": "<p>C’est un prêt sans intérêts, accordé par une banque partenaire de l’État, pour financer des travaux d’amélioration de la performance énergétique d’un logement. Selon service-public.gouv.fr, il s’adresse aux propriétaires occupants et aux propriétaires bailleurs, sans condition de revenus. Le logement doit être une résidence principale achevée depuis plus de deux ans au début des travaux ; en cas de location, elle doit intervenir dans les six mois suivant la fin des travaux.</p>"
+    },
+    {
+      "h2": "Quels plafonds de prêt ?",
+      "html": "<p>Le montant dépend du type de projet :</p><ul><li><strong>Rénovation ciblée :</strong> 7 000 € pour une action sur les fenêtres, 15 000 € pour une autre action seule, 25 000 € pour deux travaux, 30 000 € pour trois travaux ou plus.</li><li><strong>Rénovation globale :</strong> jusqu’à 50 000 €.</li><li><strong>Assainissement non collectif :</strong> jusqu’à 10 000 €.</li></ul><p>Un éco-PTZ complémentaire peut être demandé jusqu’au 31 décembre 2027, dans les cinq ans suivant l’offre du premier prêt. Le total des deux prêts reste plafonné (jusqu’à 50 000 €, 30 000 € dans certains cas selon la nature des travaux).</p>"
+    },
+    {
+      "h2": "Durée et exigences : RGE et audit énergétique",
+      "html": "<p>Les travaux doivent être terminés dans les trois ans qui suivent l’octroi du prêt. Le remboursement s’étale sur 15 ans au maximum pour une rénovation ciblée et sur 20 ans au maximum pour une rénovation globale, par mensualités.</p><p>Les travaux doivent être réalisés par une entreprise <strong>RGE</strong> dont les qualifications correspondent aux travaux. Pour une rénovation globale, un audit énergétique réalisé par un professionnel qualifié est exigé en France métropolitaine ; il doit montrer un gain d’au moins deux classes au DPE. Voir aussi notre article sur l’<a href=\"/blog/audit-energetique-vente/\">audit énergétique</a> et <a href=\"/guides/verifier-un-artisan/\">comment vérifier un artisan</a>.</p>"
+    },
+    {
+      "h2": "Cumuler éco-PTZ et MaPrimeRénov’",
+      "html": "<p>L’éco-PTZ peut financer le reste à charge des travaux aidés par MaPrimeRénov’. Cela peut éviter d’avancer toute la somme, mais attention : les règles de MaPrimeRénov’ changent et nous ne citons pas de montants ici. Reportez-vous à notre article <a href=\"/blog/maprimerenov-comment-ca-marche/\">MaPrimeRénov’ : comment ça marche</a>, à la <a href=\"/guides/aides-renovation/\">page sur les aides</a> et à france-renov.gouv.fr. N’oubliez pas la <a href=\"/blog/tva-reduite-travaux/\">TVA réduite</a> sur les travaux éligibles.</p>"
+    },
+    {
+      "h2": "Comment faire la demande ?",
+      "html": "<ol><li>Obtenez plusieurs devis détaillés d’entreprises RGE (<a href=\"/blog/comparer-plusieurs-devis-travaux/\">comment comparer</a>).</li><li>Contactez une banque ou un établissement ayant signé une convention avec l’État (liste sur fgas.fr).</li><li>Remettez le formulaire emprunteur, le formulaire entreprise, les devis et la description des travaux.</li><li>La banque décide, selon votre endettement et votre capacité de remboursement : le prêt n’est pas automatique.</li></ol><p>Ne signez pas le devis avant d’avoir confirmé avec la banque que le projet est éligible.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "L’éco-PTZ dépend-il de mes revenus ?",
+      "a": "Non, service-public.gouv.fr indique qu’il est accordé sans condition de revenus, mais la banque étudie votre capacité de remboursement."
+    },
+    {
+      "q": "Faut-il un artisan RGE ?",
+      "a": "Oui, pour les rénovations ciblées et globales, l’entreprise doit être RGE avec des qualifications correspondant aux travaux."
+    },
+    {
+      "q": "Peut-on cumuler l’éco-PTZ avec MaPrimeRénov’ ?",
+      "a": "Oui : l’éco-PTZ peut financer le reste à charge des travaux qui ouvrent droit à MaPrimeRénov’."
+    }
+  ],
+  "sources": [
+    {
+      "title": "service-public.gouv.fr : Éco-prêt à taux zéro (éco-PTZ)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19905"
+    },
+    {
+      "title": "economie.gouv.fr : Éco-PTZ rénovation énergétique",
+      "url": "https://www.economie.gouv.fr/particuliers/eco-pret-a-taux-zero-ptz-renovation-performance-energetique"
+    },
+    {
+      "title": "France Rénov’",
+      "url": "https://france-renov.gouv.fr/"
+    }
+  ],
+  "related": [
+    "guides/aides-renovation",
+    "blog/maprimerenov-comment-ca-marche",
+    "blog/tva-reduite-travaux"
+  ],
+  "relatedTitle": "À lire aussi : aides et financement",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec",
+    "alt": "Calculatrice posée sur une table à côté d’un ordinateur",
+    "credit": "Jakub Żerdzicki",
+    "creditUrl": "https://unsplash.com/@jakubzerdzicki"
+  },
+  "type": "post",
+  "date": "2026-12-08",
+  "updated": "2026-12-08",
+  "slug": "blog/eco-ptz-pret-taux-zero-renovation"
+}
