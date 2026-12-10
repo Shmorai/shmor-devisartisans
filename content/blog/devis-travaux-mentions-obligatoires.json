@@ -1,0 +1,90 @@
+{
+  "eyebrow": "Devis · Avant de signer",
+  "title": "Devis travaux : mentions obligatoires à vérifier",
+  "description": "Devis travaux : quelles mentions obligatoires vérifier avant de signer (prix, TVA, validité, déchets), acompte ou arrhes et délai de rétractation de 14 jours.",
+  "h1": "Devis travaux : les mentions obligatoires à vérifier avant de signer",
+  "intro": "Un devis bien rédigé protège autant que le chantier lui-même. Pour les travaux de dépannage, de réparation et d’entretien, la loi impose des mentions précises, et le contrat de travaux obéit à d’autres règles. Voici, d’après service-public.gouv.fr, la liste à passer en revue avant de signer, ce qu’il faut savoir sur l’acompte et les arrhes, et dans quels cas vous pouvez vous rétracter.",
+  "keywords": [
+    "devis travaux mentions obligatoires",
+    "mentions obligatoires devis artisan",
+    "devis artisan que doit-il contenir",
+    "devis gratuit ou payant",
+    "devis travaux validité",
+    "bon pour accord devis",
+    "acompte ou arrhes travaux",
+    "délai de rétractation travaux",
+    "devis dépannage obligatoire",
+    "vérifier un devis avant de signer"
+  ],
+  "cardText": "La liste des mentions à retrouver sur un devis, acompte ou arrhes et délai de rétractation.",
+  "sections": [
+    {
+      "h2": "Un devis est-il obligatoire pour des travaux ?",
+      "html": "<p>Pas pour tous les travaux. Selon service-public.gouv.fr, le devis écrit est <strong>obligatoire pour le dépannage, la réparation et l’entretien</strong> dans de nombreux métiers du bâtiment (plomberie, électricité, toiture, isolation, peinture, serrurerie…). L’obligation dépend du type de travaux, pas du montant. Un professionnel qui n’en remet pas s’expose à une amende pouvant aller jusqu’à 3 000 € pour une personne physique et 15 000 € pour une société.</p><p>Pour les autres chantiers, un devis détaillé reste vivement conseillé : c’est lui qui fixe ce que vous achetez. Notre guide <a href=\"/guides/devis-travaux/\">devis travaux</a> explique comment le lire.</p>"
+    },
+    {
+      "h2": "Les mentions que doit contenir le devis",
+      "html": "<p>Pour les travaux concernés, le devis doit comporter :</p><ul><li>la <strong>date</strong> de rédaction, le <strong>nom et l’adresse</strong> de l’entreprise, votre nom et le <strong>lieu d’exécution</strong> ;</li><li>la <strong>nature exacte</strong> des travaux ;</li><li>le détail de chaque prestation et produit, avec <strong>quantités et prix unitaires</strong> ;</li><li>le <strong>taux horaire de main-d’œuvre TTC</strong> et la façon dont le temps est décompté ;</li><li>les éventuels <strong>frais de déplacement</strong> ;</li><li>le <strong>total HT et TTC</strong>, avec le taux de TVA ;</li><li>la <strong>durée de validité</strong> de l’offre ;</li><li>la mention indiquant si le devis est <strong>gratuit ou payant</strong>, et son prix s’il est payant.</li></ul><p>Le professionnel doit aussi vous informer que vous pouvez conserver les pièces remplacées. Si le chantier produit des déchets (construction, rénovation, démolition), le devis doit préciser comment ils seront évacués et traités, et à quel coût.</p>"
+    },
+    {
+      "h2": "Gratuit ou payant ?",
+      "html": "<p>Un devis peut être gratuit ou payant, mais l’entreprise doit vous prévenir avant. Si une facturation est prévue, son montant doit figurer sur le devis. Demandez-le par écrit avant de lancer plusieurs demandes, et pensez à <a href=\"/blog/comparer-plusieurs-devis-travaux/\">comparer plusieurs devis</a> sur la même base.</p>"
+    },
+    {
+      "h2": "Signature, « bon pour accord » et contrat",
+      "html": "<p>Le devis engage les deux parties dès qu’ils l’ont signé. Écrivez « bon pour accord » avant votre signature, et conservez un original daté et signé. Un contrat écrit n’est pas obligatoire pour des travaux courants, mais il sert de preuve : on y trouve en général les identifiants de l’entreprise (SIREN, RCS ou RM), l’assurance décennale pour les travaux de structure, le calendrier de paiement, le prix final, les dates de début et de fin et les pénalités éventuelles. Vérifiez aussi les garanties dans notre guide pour <a href=\"/guides/verifier-un-artisan/\">vérifier un artisan</a>.</p>"
+    },
+    {
+      "h2": "Acompte ou arrhes : lisez bien",
+      "html": "<p>Service-public.gouv.fr insiste : regardez le mot employé. Si le document ne précise rien, la somme versée est considérée comme des <strong>arrhes</strong>.</p><ul><li><strong>Acompte</strong> : engagement ferme. Si vous renoncez, vous perdez la somme et l’entreprise peut demander des dommages et intérêts ; si c’est elle qui renonce, elle rembourse et peut devoir des dommages et intérêts.</li><li><strong>Arrhes</strong> : chacun peut se dédire. Vous perdez les arrhes si vous renoncez ; si l’entreprise renonce, elle vous rend le double.</li></ul><p>Pour savoir quel montant demander ou accepter, lisez <a href=\"/blog/acompte-travaux-combien/\">acompte travaux : combien payer</a>.</p>"
+    },
+    {
+      "h2": "Peut-on se rétracter après avoir signé ?",
+      "html": "<p>Cela dépend du lieu de signature. Si vous avez signé <strong>dans les locaux de l’entreprise</strong>, il n’y a pas de droit de rétractation. Si vous avez signé <strong>à distance ou après un démarchage à domicile</strong>, vous disposez de 14 jours calendaires, sans motif, en envoyant un courrier recommandé avec accusé de réception. Ce droit ne s’applique pas aux travaux urgents, comme une fuite d’eau. En cas de litige, commencez par un courrier recommandé, puis envisagez un médiateur de la consommation ou SignalConso.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Un devis d’artisan est-il toujours gratuit ?",
+      "a": "Non. Il peut être gratuit ou payant, mais l’entreprise doit vous le dire avant et indiquer son prix sur le devis s’il est payant."
+    },
+    {
+      "q": "Que risque un professionnel qui ne fournit pas de devis obligatoire ?",
+      "a": "Selon service-public.gouv.fr, une amende administrative pouvant atteindre 3 000 € pour une personne physique et 15 000 € pour une société."
+    },
+    {
+      "q": "Quelle différence entre acompte et arrhes ?",
+      "a": "L’acompte est un engagement ferme, tandis que les arrhes permettent à chacun de se dédire en perdant les arrhes (client) ou en rendant le double (entreprise). Sans précision, la somme est considérée comme des arrhes."
+    },
+    {
+      "q": "Ai-je 14 jours pour annuler un devis signé chez l’artisan ?",
+      "a": "Non, pas si vous avez signé dans les locaux de l’entreprise. Le délai de 14 jours vise les contrats signés à distance ou après démarchage à domicile, hors travaux urgents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "service-public.gouv.fr : Devis obligatoire, activités concernées",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31144"
+    },
+    {
+      "title": "service-public.gouv.fr : Doit-on signer un devis ou un contrat avant des travaux ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16830"
+    }
+  ],
+  "related": [
+    "guides/devis-travaux",
+    "blog/comparer-plusieurs-devis-travaux",
+    "blog/acompte-travaux-combien"
+  ],
+  "relatedTitle": "À lire aussi",
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "slug": "blog/devis-travaux-mentions-obligatoires",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85",
+    "alt": "Personne écrivant sur un document papier à un bureau",
+    "credit": "Scott Graham",
+    "creditUrl": "https://unsplash.com/@amstram"
+  }
+}
